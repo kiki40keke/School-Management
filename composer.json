@@ -1,0 +1,24 @@
+{
+    "name": "eta/projet-eta",
+    "description": "ceci est un projet ecole",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Kely Kensky Laguerre"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\":"Private/"
+        }
+    },
+    "require": {
+        "altorouter/altorouter": "^2.0",
+        "phpmailer/phpmailer": "^6.8",
+        "spatie/async": "^1.6",
+        "ext-pdo": "*",
+        "ext-gd": "*",
+        "dompdf/dompdf": "^2.0",
+        "ext-intl": "*"
+    }
+}
